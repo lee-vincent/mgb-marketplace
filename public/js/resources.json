@@ -1,0 +1,145 @@
+{
+  "categories": [
+    "All",
+    "Grant Resources",
+    "Research Data Storage",
+    "Computing",
+    "Training",
+    "Support",
+    "Software"
+  ],
+  "resources": [
+    {
+      "id": "erisone-hpc",
+      "title": "New!! High Performance Computing Powered by AHEAD",
+      "categories": ["Computing", "Software"],
+      "image": "images/illustrations/compute.svg",
+      "description": "Couple high performance computing and storage for active analysis, with thousands of CPU and GPU cores to scale computational workloads across the enterprise.",
+      "primaryLink": { "label": "Check out the documentation", "url": "https://rc.partners.org" },
+      "requestLink": { "label": "Request Access", "url": "mailto:hpcsupport@partners.org" }
+    },
+    {
+      "id": "documentation",
+      "title": "Documentation",
+      "categories": ["Support", "Training"],
+      "image": "images/illustrations/docs.svg",
+      "description": "Researcher-friendly explanations for how to use Enterprise Research Infrastructure & Services (ERIS) platforms and tools.",
+      "primaryLink": { "label": "Check out the documentation", "url": "https://rc.partners.org/kb" }
+    },
+    {
+      "id": "gitlab",
+      "title": "GitLab",
+      "categories": ["Software", "Computing"],
+      "image": "images/illustrations/software.svg",
+      "description": "Maximize productivity and help your team collaborate with version control, continuous integration, and clear code reviews.",
+      "requestLink": { "label": "Request Here", "url": "https://gitlab.partners.org" }
+    },
+    {
+      "id": "globus",
+      "title": "Globus Data Transfer",
+      "categories": ["Research Data Storage", "Computing"],
+      "image": "images/illustrations/data.svg",
+      "description": "Transfer large amounts of research data within Mass General Brigham and across external institutions using a secure, easy-to-use interface.",
+      "primaryLink": { "label": "Check out the documentation", "url": "https://rc.partners.org/kb/article/globus" },
+      "requestLink": { "label": "Request Here", "url": "https://app.globus.org" }
+    },
+    {
+      "id": "software-install",
+      "title": "HPC Licensed Software Installation",
+      "categories": ["Software", "Support"],
+      "image": "images/illustrations/software.svg",
+      "description": "Request installation of software on the HPC computing and storage environment, including licensed and open-source research applications.",
+      "requestLink": { "label": "Request Here", "url": "mailto:hpcsupport@partners.org" }
+    },
+    {
+      "id": "intro-workshops",
+      "title": "Introduction Workshops",
+      "categories": ["Training"],
+      "image": "images/illustrations/training.svg",
+      "description": "Getting-started sessions covering Intro to R for Data Analysis, Intro to Python for Data Analysis, and Intro to Using the High Performance Computer.",
+      "primaryLink": { "label": "View the schedule", "url": "https://rc.partners.org/training" }
+    },
+    {
+      "id": "letter-support",
+      "title": "Letter of Support & Collaboration",
+      "categories": ["Grant Resources", "Support"],
+      "image": "images/illustrations/grant.svg",
+      "description": "Demonstrate to granting agencies that your research group has consulted with Research Computing to lay out actionable plans for analysis workflows, data management, and budgets.",
+      "requestLink": { "label": "Request Here", "url": "mailto:researchcomputing@partners.org" }
+    },
+    {
+      "id": "long-term-storage",
+      "title": "Long-term Storage",
+      "categories": ["Research Data Storage", "Grant Resources"],
+      "image": "images/illustrations/storage.svg",
+      "description": "Store data for longer periods (3-10 years) to meet requirements from granting agencies, publications, or research communities.",
+      "primaryLink": { "label": "Check out the documentation", "url": "https://rc.partners.org/kb/article/storage" },
+      "requestLink": { "label": "Request Here", "url": "mailto:researchcomputing@partners.org" }
+    },
+    {
+      "id": "nearline-storage",
+      "title": "Nearline Project Storage",
+      "categories": ["Research Data Storage"],
+      "image": "images/illustrations/storage.svg",
+      "description": "Store data that is not actively being analyzed but needs to be managed near computing resources like the ERISOne HPC and Research Cloud.",
+      "requestLink": { "label": "Request Here", "url": "mailto:researchcomputing@partners.org" }
+    },
+    {
+      "id": "ondemand",
+      "title": "Open OnDemand HPC Interface",
+      "categories": ["Computing", "Software"],
+      "image": "images/illustrations/compute.svg",
+      "description": "Easily access Research Computing resources from any device through your browser. Visit the URL to register automatically.",
+      "requestLink": { "label": "Request Here", "url": "https://rc.partners.org/ondemand" }
+    },
+    {
+      "id": "journal-club",
+      "title": "Data Science Journal Club",
+      "categories": ["Training"],
+      "image": "images/illustrations/training.svg",
+      "description": "For trainees and staff wishing to learn more about HPC usage, data science, and data analytics. Contact us for meeting times and topics.",
+      "requestLink": { "label": "Contact us", "url": "mailto:researchcomputing@partners.org" }
+    },
+    {
+      "id": "support-tickets",
+      "title": "Support Tickets",
+      "categories": ["Support"],
+      "image": "images/illustrations/support.svg",
+      "description": "An email-based ticketing system to ask questions, identify and resolve errors with Research Computing services, and request new services.",
+      "requestLink": { "label": "Request Here", "url": "mailto:hpcsupport@partners.org" }
+    },
+    {
+      "id": "research-cloud",
+      "title": "Research Cloud",
+      "categories": ["Computing", "Research Data Storage"],
+      "image": "images/illustrations/compute.svg",
+      "description": "Develop and deploy analysis tools; interact with your own virtualized, remote computer to create and test workflows for longer periods than the HPC environment allows.",
+      "primaryLink": { "label": "Check out the documentation", "url": "https://rc.partners.org/kb/article/cloud" },
+      "requestLink": { "label": "Request Here", "url": "https://cloud.rc.partners.org" }
+    },
+    {
+      "id": "office-hours",
+      "title": "Research Computing Office Hours",
+      "categories": ["Support", "Training"],
+      "image": "images/illustrations/support.svg",
+      "description": "Open office hours where researchers can ask questions about research computing topics and get direct support from Research Computing staff.",
+      "requestLink": { "label": "Join a session", "url": "https://rc.partners.org/office-hours" }
+    },
+    {
+      "id": "facilities-plan",
+      "title": "Facilities & Cyberinfrastructure Plan",
+      "categories": ["Grant Resources"],
+      "image": "images/illustrations/grant.svg",
+      "description": "Use this prewritten document detailing Research Computing facilities, support, and services to strengthen the facilities section of your grant proposals.",
+      "requestLink": { "label": "Request Here", "url": "mailto:researchcomputing@partners.org" }
+    },
+    {
+      "id": "buyin",
+      "title": "Research Computing Buy-in Program",
+      "categories": ["Computing", "Research Data Storage"],
+      "image": "images/illustrations/storage.svg",
+      "description": "Extend computing and storage quotas beyond the standard allocations provided to all research groups at Mass General Brigham.",
+      "requestLink": { "label": "Request Here", "url": "mailto:researchcomputing@partners.org" }
+    }
+  ]
+}

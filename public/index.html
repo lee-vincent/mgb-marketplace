@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Research Digital Marketplace | Mass General Brigham</title>
+  <meta name="description" content="Mass General Brigham Research Computing offers a variety of technology solutions for researchers. Explore our digital marketplace of computing, storage, software, training, and grant resources." />
+
+  <!-- Open Graph / social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Mass General Brigham Research Computing" />
+  <meta property="og:title" content="Research Digital Marketplace" />
+  <meta property="og:description" content="Technology solutions for researchers at Mass General Brigham." />
+  <meta property="og:url" content="https://researchcomputing.massgeneralbrigham.org/marketplace" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Research Digital Marketplace" />
+  <meta name="twitter:description" content="Technology solutions for researchers at Mass General Brigham." />
+
+  <link rel="icon" type="image/svg+xml" href="images/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Georgia&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Skip links for accessibility -->
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Utility bar -->
+  <div class="utility-bar">
+    <div class="container utility-bar__inner">
+      <span class="utility-bar__label">Explore Mass General Brigham</span>
+      <nav aria-label="Utility navigation">
+        <ul class="utility-bar__links">
+          <li><a href="https://www.massgeneralbrigham.org/en/patient-care" target="_blank" rel="noopener">Patient Care</a></li>
+          <li><a href="https://www.massgeneralbrigham.org/en/research-and-innovation" target="_blank" rel="noopener">Research</a></li>
+          <li><a href="https://researchers.massgeneralbrigham.org" target="_blank" rel="noopener">For Researchers</a></li>
+          <li><a href="https://rc.partners.org" target="_blank" rel="noopener">Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Masthead -->
+  <header class="masthead">
+    <div class="container masthead__inner">
+      <a class="masthead__logo" href="/" aria-label="Mass General Brigham home">
+        <img src="images/mgb-logo.png" alt="Mass General Brigham" width="240" height="42" />
+      </a>
+
+      <div class="masthead__title">
+        <span class="masthead__eyebrow">Research Computing</span>
+      </div>
+
+      <div class="masthead__actions">
+        <a class="btn btn--ghost" href="https://rc.partners.org/kb" target="_blank" rel="noopener">Find Answers</a>
+        <a class="btn btn--primary" href="mailto:hpcsupport@partners.org">Get Help</a>
+        <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Primary navigation -->
+  <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+    <div class="container">
+      <ul class="primary-nav__list">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">News</a></li>
+        <li><a href="#">Security</a></li>
+        <li><a href="#">Tech Solutions</a></li>
+        <li><a href="#" aria-current="page" class="is-active">Research Computing</a></li>
+        <li><a href="#">Policies</a></li>
+        <li><a href="https://rc.partners.org" target="_blank" rel="noopener">System Status</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Breadcrumbs -->
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <div class="container">
+      <ol class="breadcrumbs__list">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Research Computing</a></li>
+        <li aria-current="page">Research Digital Marketplace</li>
+      </ol>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <!-- Page hero -->
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="page-hero__title">Research Digital Marketplace</h1>
+        <p class="page-hero__lede">
+          Mass General Brigham Research Computing offers a variety of technology
+          solutions for researchers. As our digital marketplace for researchers
+          evolves, we will continue to update this site with more detailed resources.
+        </p>
+        <p class="page-hero__note">
+          New to research computing? See our
+          <a href="#">tips on choosing the right resource</a>.
+        </p>
+      </div>
+    </section>
+
+    <!-- Marketplace -->
+    <section class="marketplace" aria-labelledby="marketplace-heading">
+      <div class="container">
+        <h2 id="marketplace-heading" class="visually-hidden">Available resources</h2>
+
+        <!-- Search + filter controls -->
+        <div class="controls">
+          <div class="controls__search">
+            <label for="resource-search" class="visually-hidden">Search resources</label>
+            <input
+              type="search"
+              id="resource-search"
+              placeholder="Search resources…"
+              autocomplete="off"
+            />
+          </div>
+          <div class="controls__filters" id="filter-tabs" role="tablist" aria-label="Filter resources by category">
+            <!-- Filter buttons injected by JS -->
+          </div>
+        </div>
+
+        <p class="results-count" id="results-count" aria-live="polite"></p>
+
+        <!-- Card grid -->
+        <div class="card-grid" id="card-grid">
+          <!-- Cards injected by JS -->
+        </div>
+
+        <!-- Empty state -->
+        <div class="empty-state" id="empty-state" hidden>
+          <p>No resources match your search. Try a different term or category.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact strip -->
+    <section class="contact-strip">
+      <div class="container contact-strip__inner">
+        <div>
+          <h2>Need help choosing?</h2>
+          <p>Our Research Computing team can help you find the right resource for your project, grant, or workflow.</p>
+        </div>
+        <a class="btn btn--primary btn--lg" href="mailto:researchcomputing@partners.org">Contact Research Computing</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container site-footer__top">
+      <div class="site-footer__brand">
+        <img src="images/mgb-logo-white.png" alt="Mass General Brigham" width="220" height="38" />
+        <p class="site-footer__contact">
+          Research Computing<br />
+          (617) 726-2000<br />
+          <a href="mailto:researchcomputing@partners.org">researchcomputing@partners.org</a>
+        </p>
+      </div>
+
+      <nav class="site-footer__col" aria-label="Resources">
+        <h3>Resources</h3>
+        <ul>
+          <li><a href="#">Documentation</a></li>
+          <li><a href="#">Getting Started</a></li>
+          <li><a href="#">Training</a></li>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">System Status</a></li>
+        </ul>
+      </nav>
+
+      <nav class="site-footer__col" aria-label="About Mass General Brigham">
+        <h3>About</h3>
+        <ul>
+          <li><a href="https://www.massgeneralbrigham.org" target="_blank" rel="noopener">Mass General Brigham</a></li>
+          <li><a href="#">Research & Innovation</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">News</a></li>
+          <li><a href="#">Give</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-footer__col">
+        <h3>Connect</h3>
+        <ul class="site-footer__social">
+          <li><a href="#" aria-label="Facebook">Facebook</a></li>
+          <li><a href="#" aria-label="X">X (Twitter)</a></li>
+          <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+          <li><a href="#" aria-label="YouTube">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="site-footer__bottom">
+      <div class="container site-footer__bottom-inner">
+        <p>&copy; <span id="current-year">2026</span> Mass General Brigham. All rights reserved.</p>
+        <ul class="site-footer__legal">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Use</a></li>
+          <li><a href="#">Nondiscrimination</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

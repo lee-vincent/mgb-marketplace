@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page Not Found | Mass General Brigham Research Computing</title>
+  <link rel="icon" type="image/svg+xml" href="images/mgb-logo-building.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <style>
+    .error-page {
+      min-height: 70vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .error-page__code {
+      font-family: var(--font-serif);
+      font-size: 6rem;
+      color: var(--mgb-blue);
+      line-height: 1;
+      margin: 0;
+    }
+    .error-page__title { color: var(--mgb-blue-dark); font-size: 1.8rem; }
+    .error-page p { color: var(--ink-soft); max-width: 480px; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="container masthead__inner">
+      <a class="masthead__logo" href="/" aria-label="Mass General Brigham home">
+        <img src="images/mgb-lopng" alt="Mass General Brigham" width="240" height="42" />
+      </a>
+    </div>
+  </header>
+
+  <main class="error-page">
+    <p class="error-page__code">404</p>
+    <h1 class="error-page__title">We couldn&rsquo;t find that page</h1>
+    <p>The page you&rsquo;re looking for may have moved or no longer exists. Let&rsquo;s get you back to the Research Digital Marketplace.</p>
+    <a class="btn btn--primary btn--lg" href="/">Return to Marketplace</a>
+  </main>
+</body>
+</html>

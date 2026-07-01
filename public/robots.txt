@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://researchcomputing.massgeneralbrigham.org/sitemap.xml
